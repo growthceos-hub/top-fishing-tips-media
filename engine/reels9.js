@@ -109,5 +109,26 @@ const REELS9 = [
       { at: 'Sígueme', kind: 'cta' }
     ],
     caption: 'Si vas a pescar en kayak, no salgas sin esto 🛶⚠️\n📌 Guárdalo y compártelo con quien sale en kayak\n\n1️⃣ Chaleco salvavidas puesto, no guardado.\n2️⃣ Mira el viento antes de salir: con viento de tierra te aleja de la costa y cuesta mucho volver.\n3️⃣ Avisa a alguien de dónde vas y a qué hora vuelves, y lleva el móvil en una funda estanca.\n\n💬 ¿Pescas en kayak? 👇' + CTA + '#pesca #pescaespaña #kayakfishing #pescaenkayak #seguridad #pescademar #consejosdepesca #fishing #topfishingtips' },
+  { id: '88_espantas_peces', theme: 'river',
+    script: 'Estás espantando a los peces sin darte cuenta. Uno: no pises fuerte en la orilla; las vibraciones llegan al agua y los peces se van. Dos: no dejes que tu sombra caiga sobre el agua; colócate con el sol de cara. Tres: de noche, no apuntes con la linterna al agua; usa luz roja en el frontal. Sígueme para más.',
+    segs: [
+      { at: 'Estás espantando', kind: 'hook', lines: ['ESTÁS ESPANTANDO', 'A LOS PECES'], badge: 'SIN DARTE CUENTA', icon: 'warning' },
+      { at: 'Uno:', kind: 'tip', n: '1', title: 'NO PISES FUERTE', icon: 'waves', sub: 'Las vibraciones llegan al agua' },
+      { at: 'Dos:', kind: 'tip', n: '2', title: 'OJO CON TU SOMBRA', icon: 'sunicon', sub: 'Ponte con el sol de cara' },
+      { at: 'Tres:', kind: 'tip', n: '3', title: 'LUZ ROJA', icon: 'headlamp', sub: 'Nunca apuntes al agua' },
+      { at: 'Sígueme', kind: 'cta' }
+    ],
+    caption: 'Estás espantando a los peces sin darte cuenta 😱🎣\n📌 Guárdalo para tu próxima salida\n\n1️⃣ No pises fuerte en la orilla: las vibraciones llegan al agua y los peces se van.\n2️⃣ No dejes que tu sombra caiga sobre el agua: colócate con el sol de cara.\n3️⃣ De noche, no apuntes con la linterna al agua: usa luz roja en el frontal.\n\n💬 ¿Cuál hacías tú? 👇' + CTA + '#pesca #pescaespaña #pescaderio #trucos #errores #pescadesdeorilla #consejosdepesca #fishing #topfishingtips' },
+
+  { id: '89_pescar_con_ninos', theme: 'day',
+    script: 'Si vas a pescar con niños, haz esto y querrán repetir. Uno: busca un sitio con picadas fáciles, como un puerto con peces pequeños; lo importante es que piquen. Dos: usa una caña corta y una boya grande que vean bien. Tres: salidas cortas, de una o dos horas, con merienda y chaleco si hay agua profunda. Sígueme para más.',
+    segs: [
+      { at: 'Si vas', kind: 'hook', lines: ['PESCAR', 'CON NIÑOS'], badge: 'QUE QUIERAN REPETIR', icon: 'gift' },
+      { at: 'Uno:', kind: 'tip', n: '1', title: 'PICADAS FÁCILES', icon: 'fish', sub: 'Lo importante es que piquen' },
+      { at: 'Dos:', kind: 'tip', n: '2', title: 'CAÑA CORTA Y BOYA', icon: 'float', sub: 'Que la vean bien' },
+      { at: 'Tres:', kind: 'tip', n: '3', title: 'SALIDAS CORTAS', icon: 'clock', sub: 'Merienda y chaleco' },
+      { at: 'Sígueme', kind: 'cta' }
+    ],
+    caption: 'Si vas a pescar con niños, haz esto y querrán repetir 👦👧🎣\n📌 Guárdalo y compártelo con quien tenga peques\n\n1️⃣ Busca un sitio con picadas fáciles, como un puerto con peces pequeños: lo importante es que piquen.\n2️⃣ Usa una caña corta y una boya grande que vean bien.\n3️⃣ Salidas cortas, de una o dos horas, con merienda y chaleco si hay agua profunda.\n\n💬 ¿Con qué edad empezaste tú? 👇' + CTA + '#pesca #pescaespaña #pescaconniños #familia #pescaenpuerto #pescadeportiva #consejosdepesca #fishing #topfishingtips' },
 ];
 module.exports = { REELS9 };
