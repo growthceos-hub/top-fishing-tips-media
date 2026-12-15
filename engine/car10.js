@@ -88,10 +88,10 @@ module.exports = [
         { icon: 'hook', b: 'Palomar', s: 'Fácil, rápido y muy resistente' },
         { icon: 'circlehook', b: 'Clinch mejorado', s: 'Para nailon fino y anzuelos pequeños' }] },
       { num: 2, title: 'Unir dos hilos', rows: [
-        { icon: 'leader', b: 'Doble uni', s: 'Une hilos de distinto grosor' },
-        { icon: 'spool', b: 'Nudo de sangre', s: 'Para hilos de grosor parecido' }] },
+        { icon: 'spool', b: 'Doble uni', s: 'Une hilos de distinto grosor' },
+        { big: '1:1', bigFill: '#1F7A86', b: 'Nudo de sangre', s: 'Para hilos de grosor parecido' }] },
       { num: 3, title: 'Trenzado a fluoro', rows: [
-        { icon: 'layers', b: 'Nudo FG', s: 'Fino y fuerte: pasa por las anillas' },
+        { icon: 'reel', b: 'Nudo FG', s: 'Fino y fuerte: pasa por las anillas' },
         { icon: 'check', b: 'Alternativa fácil', s: 'Doble uni con más vueltas en el trenzado' }] },
       { num: 4, title: 'El truco que falla todo el mundo', rows: [
         { icon: 'drop', b: 'Moja el nudo', s: 'Saliva o agua antes de apretar' },
