@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Make__scenario_run",
+      "mcp__Make__scenario_execution_list",
+      "mcp__Make__scenario_execution_get",
+      "mcp__Make__data_store_record_list"
+    ]
+  }
+}
